@@ -370,3 +370,21 @@ a:has(> .custom-title) {
   margin: 50px auto;
   justify-content: center;
 }
+
+.pvig-quote::before {
+  content: "";
+  background: url('/images/quasar.png') 69% 60%; /* We might want to change this portrait to something else in the future */
+  position: absolute;
+  width: 8%;
+  height: 70px;
+  left: 3%;
+}
+
+.pvig-quote {
+  font-weight: bold;
+  font-style: italic;
+  margin: 0 7% 1rem 11%;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 0.4em 0.8em;
+  text-align: left;
+}
