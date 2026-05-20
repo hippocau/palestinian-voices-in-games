@@ -70,6 +70,10 @@ p {
   font-size: 0.5em;
 }
 
+a > .custom-title:hover {
+  text-shadow: 3px 3px 0px rgba(210, 255, 210, 0.7), 5px 5px 0px rgba(80, 80, 70, 0.7);
+}
+
 a:has(> .custom-title) {
   color: inherit;
   text-decoration: none;
@@ -365,4 +369,22 @@ a:has(> .custom-title) {
   background-color: rgb(2 123 255);
   margin: 50px auto;
   justify-content: center;
+}
+
+.pvig-quote::before {
+  content: "";
+  background: url('/images/quasar.png') 69% 60%; /* We might want to change this portrait to something else in the future */
+  position: absolute;
+  width: 8%;
+  height: 70px;
+  left: 3%;
+}
+
+.pvig-quote {
+  font-weight: bold;
+  font-style: italic;
+  margin: 0 7% 1rem 11%;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 0.4em 0.8em;
+  text-align: left;
 }
